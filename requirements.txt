@@ -1,0 +1,11 @@
+# Sketch Drawing Machine — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+opencv-python>=4.8.0
+numpy>=1.24.0
+pyserial>=3.5
+Pillow>=10.0.0
+
+# Optional — for HED (deep edge detection)
+# Uncomment if using HED model (requires CUDA for speed)
+# opencv-contrib-python>=4.8.0
